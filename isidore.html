@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Isidore Glodi</title>
+    <!-- Lien vers FontAwesome pour les icônes -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="isi.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <a href="#top" class="logo" id="logo"><span>&lt;/&gt;</span> GLODI</a>
+        <nav class="navbar" id="navbar">
+          <a class="navbar__link" href="#top">Accueil</a>
+          <a class="navbar__link" href="#about">À propos</a>
+          <a class="navbar__link" href="#skills">Compétences</a>
+          <a class="navbar__link" href="#projects">Projets</a>
+          <a class="navbar__link" href="#services">Services</a>
+          <a class="navbar__link" href="#contact">Contact</a>
+        </nav>
+        <button class="btn btn--outline nav__toggle" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="container hero__container">
+          <div class="hero__content">
+            <span class="hero__subtitle">Salut, je suis</span>
+            <h1 class="hero__title">ISIDORE GLODI</h1>
+            <h2 class="hero__job">
+              Développeur Front-End et Back-End <span>Professionnel</span>
+            </h2>
+            <p class="hero__description">
+              Je conçois et développe des interfaces web modernes, rapides,
+              accessibles et optimisées pour offrir la meilleure expérience
+              utilisateur possible.
+            </p>
+            <div class="hero__buttons">
+              <button class="btn btn--primary">
+                <i class="fa-solid fa-rocket"></i>
+                Voir mes projets
+              </button>
+              <button class="btn btn--dark">
+                <i class="fa-regular fa-envelope"></i>
+                Me contacter
+              </button>
+            </div>
+          </div>
+          <div class="hero__image-wrapper">
+            <div class="hero__glow"></div>
+            <div class="hero__image">
+              <img src="img/ISIDORE.png" alt="Portrait d'Isidore Glodi" />
+            </div>
+            <div class="experience-card">
+              <div class="experience-card__icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div>
+                <h3>5+ années d'expérience</h3>
+                <p>Passionné par le code, l'UI et la performance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNOLOGIES -->
+      <section class="technologies">
+        <div class="container">
+          <h2 class="section__title">Technologies</h2>
+          <div class="tech__list">
+            <div class="tech__item">
+              <i class="fa-brands fa-html5"></i>
+              <span>HTML5</span>
+            </div>
+            <div class="tech__item">
+              <i class="fa-brands fa-css3-alt"></i>
+              <span>CSS3</span>
+            </div>
+            <div class="tech__item">
+              <i class="fa-brands fa-js"></i>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARDS: À PROPOS, COMPÉTENCES, PROJETS -->
+      <section class="cards container cards__grid">
+        <!-- À PROPOS -->
+        <article class="card" id="about">
+          <h3 class="card__title">
+            <i class="fa-regular fa-user"></i>
+            À Propos
+          </h3>
+          <p class="card__text">
+            Développeur Front-End passionné avec une forte expérience dans la
+            création d'applications web modernes et performantes.
+          </p>
+          <p>
+            Je suis passionné par la création d'applications de bureau et de
+            sites web, mettant à profit mes compétences en développement pour
+            apporter des solutions innovantes.
+          </p>
+          <ul class="card__list">
+            <li>Code propre & maintenable</li>
+            <li>Performance</li>
+            <li>Design responsive</li>
+            <li>Accessibilité</li>
+          </ul>
+          <p><strong>Parcours scolaire :</strong></p>
+          <ul class="card__list">
+            <li>Primaire: EP <span>Saint-Luc</span></li>
+            <li>Secondaire: CS <span>Bora</span></li>
+            <li>
+              Licence: ISCI (Commerce, Informatique & Sciences Infirmières)
+            </li>
+            <li>Master: ISTL</li>
+          </ul>
+        </article>
+
+        <!-- COMPÉTENCES -->
+        <article class="card" id="skills">
+          <h3 class="card__title">
+            <i class="fa-solid fa-code"></i>
+            Compétences
+          </h3>
+          <div class="skill">
+            <div class="skill__top">
+              <span>HTML / CSS</span>
+              <span>95%</span>
+            </div>
+            <div class="skill__bar">
+              <div class="skill__progress" data-progress="95"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill__top">
+              <span>JavaScript</span>
+              <span>90%</span>
+            </div>
+            <div class="skill__bar">
+              <div class="skill__progress" data-progress="90"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJETS -->
+        <article class="card" id="projects">
+          <div class="projects__header">
+            <h3 class="card__title">
+              <i class="fa-solid fa-grip"></i>
+              Projets Récents
+            </h3>
+            <a href="#">Voir tous</a>
+          </div>
+          <div class="project">
+            <img
+              class="c"
+              src="image/Gestion bibliothèque.png"
+              alt="Gestion bibliothèque"
+            />
+
+            <div>
+              <h4>Gestion d'une bibliothèque</h4>
+              <p>Réalisé avec Visual Studio</p>
+            </div>
+            <img class="y" src="imag/portfolio.png" alt="portfolio" />
+            <div>
+              <h4>Portfolio</h4>
+              <p>Réalisé avec HTML5, CSS3 et JS</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="services" id="services">
+        <div class="container">
+          <h2 class="section__title">Services</h2>
+          <ul class="services__list">
+            <li>
+              <i class="fa-solid fa-laptop"></i> Développement de sites web
+            </li>
+            <li>
+              <i class="fa-solid fa-desktop"></i> Création d'applications
+              desktop
+            </li>
+            <li>
+              <i class="fa-solid fa-paint-brush"></i> Design d'interface (UI/UX)
+            </li>
+            <li>
+              <i class="fa-solid fa-cogs"></i> Maintenance & support technique
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER / CONTACT -->
+    <footer class="footer" id="contact">
+      <div class="container footer__container">
+        <span>
+          <i class="fa-regular fa-envelope"></i>
+          isidoreglodi3.0@gmail.com
+        </span>
+        <span>
+          <i class="fa-solid fa-phone"></i>
+          +243 979 238 145 / +243 836 744 508
+        </span>
+        <span>
+          <i class="fa-solid fa-location-dot"></i>
+          R.D. Congo / Ville de Likasi
+        </span>
+      </div>
+    </footer>
+
+    <script src="isi.js"></script>
+  </body>
+</html>
